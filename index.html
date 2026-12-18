@@ -281,7 +281,7 @@ html[data-theme="dark"] .controls button{border-color:var(--line);color:var(--in
   }
   #research .interest-spark { animation: interest-spark 1.6s ease-in-out infinite alternate; }
   #research .interest-flow { animation: interest-flow 3.4s linear infinite; }
-  #research .interest-aperture { transform-origin: 80px 48px; animation: interest-focus 4s ease-in-out infinite alternate; }
+  #research .interest-pupil { transform-origin: 80px 48px; animation: interest-focus 4s ease-in-out infinite alternate; }
 }
 @keyframes interest-belt { to { stroke-dashoffset: 12; } }
 @keyframes interest-run { to { transform: translateY(-3px) rotate(-2deg); } }
@@ -289,7 +289,7 @@ html[data-theme="dark"] .controls button{border-color:var(--line);color:var(--in
 @keyframes interest-wrench { to { transform: rotate(13deg); } }
 @keyframes interest-spark { from { opacity: .2; } to { opacity: 1; } }
 @keyframes interest-flow { to { stroke-dashoffset: -100; } }
-@keyframes interest-focus { to { transform: rotate(30deg) scale(.82); } }
+@keyframes interest-focus { to { transform: scale(.78); } }
 
 #about .about-text > p { margin: 0; }
 #about .about-text > p + p { margin-top: 0.9em; }
@@ -428,25 +428,24 @@ html[data-theme="dark"] .controls button{border-color:var(--line);color:var(--in
 </g>
 </svg></div><div><h3>Recursive Self-Improvement</h3><p>Exploring how agents can evaluate and improve agents themselves, creating a cycle of learning and refinement.</p></div></article><article class="card"><div class="card-top"><div class="number">04 / COMPUTER VISION</div><svg class="card-art interest-art" viewBox="0 0 160 96" aria-hidden="true">
   <defs>
-    <radialGradient id="cv-glass" cx="35%" cy="28%" r="73%">
-      <stop stop-color="#9f748e" />
-      <stop offset=".45" stop-color="#443248" />
-      <stop offset="1" stop-color="#1b1721" />
+    <radialGradient id="cv-iris">
+      <stop stop-color="#321a24"/>
+      <stop offset=".6" stop-color="#a8455c"/>
+      <stop offset=".84" stop-color="#f696a1"/>
+      <stop offset="1" stop-color="#713044"/>
     </radialGradient>
-    <linearGradient id="cv-ring" x2=".8" y2="1">
-      <stop stop-color="#e7b4af" />
-      <stop offset="1" stop-color="#583e51" />
+    <linearGradient id="cv-lid" x2="0" y2="1">
+      <stop stop-color="#f7c6c9"/>
+      <stop offset="1" stop-color="#98566c"/>
     </linearGradient>
   </defs>
-  <rect x="32" y="12" width="96" height="72" rx="16" fill="#30262f" stroke="#57414c" />
-  <circle cx="80" cy="48" r="30" fill="#201a23" stroke="url(#cv-ring)" stroke-width="2" />
-  <circle cx="80" cy="48" r="25" fill="url(#cv-glass)" stroke="#986b83" stroke-opacity=".55" />
-  <g class="interest-aperture">
-    <path d="M80 25l12 16 11 7-19 3-4 20-12-16-11-7 19-3Z" fill="#bf8eaa" opacity=".23" />
-    <circle cx="80" cy="48" r="10" fill="#251d2b" stroke="#d89cac" stroke-opacity=".65" />
-  </g>
-  <ellipse cx="70" cy="36" rx="7" ry="3" transform="rotate(-32 70 36)" fill="#ffe1dc" opacity=".65" />
-  <path d="M41 31v-9h9m60 0h9v9m0 34v9h-9m-60 0h-9v-9" fill="none" stroke="#edb4b6" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M15 48Q80-21 145 48Q80 117 15 48Z" fill="#281b26" stroke="url(#cv-lid)" stroke-width="2.5"/>
+  <path d="M32 27Q80-8 128 27" fill="none" stroke="#aa6278" opacity=".55" stroke-linecap="round"/>
+  <circle cx="80" cy="48" r="22" fill="url(#cv-iris)" stroke="#f4a5ad" stroke-opacity=".55"/>
+  <circle cx="80" cy="48" r="17" fill="none" stroke="#ffd5d7" stroke-opacity=".48" stroke-width="2" stroke-dasharray="1 3"/>
+  <circle class="interest-pupil" cx="80" cy="48" r="9" fill="#160f18"/>
+  <circle cx="87" cy="40" r="3.5" fill="#ffe9e5"/>
+  <circle cx="73" cy="55" r="1.5" fill="#ffbcc2" opacity=".7"/>
 </svg></div><div><h3>Computer Vision</h3><p>Drawing on my undergraduate research in computer vision, especially few-shot learning and fine-grained image classification.</p></div></article></div></section><section class="section" id="publications"><div class="section-head"><div class="label">RESEARCH</div><h2>Selected research work</h2></div><p class="work-years-note">Organized by year the work was carried out; publication dates may differ.</p><div class="work-timeline"><div class="year-group"><div class="work-year">2026<span>WORK</span></div><div class="pub-list">
 <article class="pub work-card">
   <a class="work-cover" href="https://github.com/Infini-AI-Lab/Serving-System-Designer" target="_blank" rel="noopener"><img src="assets/research/ssd-overview.gif?v=9104371" alt="Serving System Designer animated overview" loading="lazy"></a>
